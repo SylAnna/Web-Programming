@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Englebert&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: "Englebert", cursive;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+}
+.form-container{
+   margin: 50px auto;
+   display:flex;
+   flex-direction: column;
+   align-items: center;
+   gap:20px;
+   justify-content: center;
+   height:550px;
+   padding:130px;
+   border:5px solid rgb(77, 4, 195);
+   box-shadow:inset 10px 10px 60px rgb(14, 22, 91);
+   border-radius:50px;
+   width:500px;
+   color:white;
+
+   
+}
+
+#ageForm{
+    display:flex;
+    flex-direction: column;
+    width:50%;
+    justify-content: center;
+    align-items: center;
+    font-size:1.5rem;
+    gap:20px;
+}
+
+
+
+
+label{
+    white-space:nowrap;
+}
+
+.submit-btn{
+    font:inherit;
+    width:230px;
+    height:80px;
+    border: 2px solid purple;
+    border-radius:30px;
+    background-color: rgb(194, 126, 194);
+    opacity: 0.8;
+    color:white;
+    font-weight:bold;
+    letter-spacing: 4px;
+    
+    
+}
+.submit-btn:hover{
+    background-color: purple;
+    cursor:pointer;
+    transition-duration: 0.3s;
+    box-shadow:inset 1px 1px 10px 5px rgb(67, 19, 67);
+}
+input{
+    height:80px;
+    width:180px;
+    border: 2px solid purple;
+    border-radius:10px;
+    box-shadow: 5px 5px 50px;
+    text-align:center;
+    font-size:1.2rem;
+    font-family: inherit;
+}
+
+
+
+p{
+    padding-bottom:20px;
+    font-weight:bold;
+    font-size:2rem;
+}
+
+h2{
+    padding-top:20px;
+}
+
+#msg-age{
+    text-align: center;
+}
+
+#prime-check-msg{
+    text-align: center;
+}
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+
+
+@media (max-width: 480px) {
+    .form-container {
+        padding: 30px;
+        border-radius: 20px;
+    }
+    
+    .submit-btn, .submit-btn-prime {
+        width: 180px;
+        height: 60px;
+    }
+}
+}
